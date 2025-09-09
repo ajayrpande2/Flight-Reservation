@@ -1,0 +1,22 @@
+
+Parent--------Child
+
+public = public
+public != private
+public != protected
+public != default
+
+private = default
+private = public
+private = private
+private = protected
+
+protected = public
+protected != private
+protected = protected
+protected = default
+
+default = default
+default = public
+default != private
+default = protected
